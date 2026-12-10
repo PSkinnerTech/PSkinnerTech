@@ -1,6 +1,6 @@
 # Patrick Skinner
 
-**AI Engineer · Learning Science Engineer · Educator**
+**AI Engineer · Educator**
 
 On a mission to accelerate educational outcomes for 1 billion students.
 
